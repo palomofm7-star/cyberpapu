@@ -1,0 +1,6 @@
+{
+  "estatica": { "sounds": ["cyberrespawn:estatica"] },
+  "nave": { "sounds": ["cyberrespawn:nave"] },
+  "caida": { "sounds": ["cyberrespawn:caida"] },
+  "impacto": { "sounds": ["cyberrespawn:impacto"] }
+}
